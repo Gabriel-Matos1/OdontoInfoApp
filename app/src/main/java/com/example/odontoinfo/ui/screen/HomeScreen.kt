@@ -1,59 +1,78 @@
 package com.example.odontoinfo.ui.screen
 
-
-import android.content.ClipData
-import androidx.compose.material3.Button
-import androidx.compose.material3.Text
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.draw.DrawModifier
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.tooling.preview.Preview
+
+import com.example.odontoinfo.R
 import com.example.odontoinfo.components.Header
 import com.example.odontoinfo.components.MenuItemsContainer
 import com.example.odontoinfo.components.Text_SubTitle_Style
 import com.example.odontoinfo.models.ItemMenu
-import com.example.odontoinfo.ui.screen.BookScreen
-import androidx.compose.ui.res.stringResource
-import com.example.odontoinfo.R
 
 @Composable
 fun HomeScreen(
     onHomeClick: () -> Unit,
     onBookClick: () -> Unit,
-    onQuizHomeClick: () -> Unit
+    onQuizHomeClick: () -> Unit,
+    onNavigate: (String) -> Unit
 ) {
 
-    val Button_session_3D = listOf(
-        ItemMenu(Text_Item = "Conjuntos Completos", "ConjuntoCompletoScreen"),
-        ItemMenu("DentesUnitarios", "DentesUnitariosScreen")
+    val buttonSession3D = listOf(
+        ItemMenu(
+            Text_Item = "Conjuntos Completos",
+            Route_Item = "DentalModelScreen"
+        ),
+        ItemMenu(
+            Text_Item = "Dentes Unitários",
+            Route_Item = "DentalModelScreen"
+        )
     )
-    val Button_Session_information = listOf(
-        ItemMenu(Text_Item = "InformaçãoSobre CDAS", "CDAS_Screen"),
-        ItemMenu(Text_Item = "Informação sobre Caries Geral", Route_Item = "InfoCariesGeralScreen")
+
+    val buttonSessionInformation = listOf(
+        ItemMenu(
+            Text_Item = "Informação sobre ICDAS",
+            Route_Item = "BookScreen"
+        ),
+        ItemMenu(
+            Text_Item = "Informação sobre Cáries Geral",
+            Route_Item = "Book_InformationScreen"
+        )
     )
-    val Button_Session_Quiz = listOf(
-        ItemMenu(Text_Item = "Quiz Rapido", "QuizFastScreen"),
-        ItemMenu(Text_Item = "Quiz Por Tempo Definido", Route_Item = "QuizTimeScreen")
+
+    val buttonSessionQuiz = listOf(
+        ItemMenu(
+            Text_Item = "Quiz Rápido",
+            Route_Item = "QuickQuizHomeScreen"
+        )
     )
+
     Column(modifier = Modifier.fillMaxWidth()) {
         Header()
+
         Text_SubTitle_Style(stringResource(R.string.sessao_3D))
-        MenuItemsContainer(Button_session_3D, onNavigate = {})
+        MenuItemsContainer(buttonSession3D, onNavigate = onNavigate)
+
         Text_SubTitle_Style(stringResource(R.string.sessao_Book))
-        MenuItemsContainer(Button_Session_information, onNavigate = {})
+        MenuItemsContainer(buttonSessionInformation, onNavigate = onNavigate)
+
         Text_SubTitle_Style(stringResource(R.string.sessao_Quiz))
-        MenuItemsContainer(Button_Session_Quiz, onNavigate = {})
+        MenuItemsContainer(buttonSessionQuiz, onNavigate = onNavigate)
+        Text_SubTitle_Style("\n\n")
+
     }
 }
 
-@Preview(showBackground = true, widthDp = 800)
+@Preview(showBackground = true, widthDp = 400)
 @Composable
 fun HomeScreenPreview() {
     HomeScreen(
         onHomeClick = {},
         onBookClick = {},
-        onQuizHomeClick = {}
+        onQuizHomeClick = {},
+        onNavigate = {}
     )
 }

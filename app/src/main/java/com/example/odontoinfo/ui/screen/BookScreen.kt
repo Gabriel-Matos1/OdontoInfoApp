@@ -1,7 +1,6 @@
 package com.example.odontoinfo.ui.screen
 
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
@@ -9,9 +8,11 @@ import com.example.odontoinfo.components.Header
 import com.example.odontoinfo.components.MenuItemsContainer
 import com.example.odontoinfo.models.ItemMenu
 import androidx.compose.foundation.layout.fillMaxSize
+import com.example.odontoinfo.components.SessionTitle
+
 @Composable
 fun BookScreen(
-    onBookClick: () -> Unit
+    onNavigate: (String) -> Unit
 ) {
     val buttonList = listOf(
         ItemMenu(
@@ -20,18 +21,21 @@ fun BookScreen(
         ),
         ItemMenu(
             "Artigos Relacionados",
-            "Book_ReferenceScreen"
+            "EmConstrucaoScreen"
         )
     )
 
     Column (modifier = Modifier.fillMaxSize()) {
         Header()
-
+        SessionTitle(
+            title = "Informações",
+            onBackClick = {
+                onNavigate("HomeScreen")
+            }
+        )
         MenuItemsContainer(
             itens = buttonList,
-            onNavigate = {
-                onBookClick()
-            }
+            onNavigate = onNavigate
         )
     }
 }
@@ -40,6 +44,6 @@ fun BookScreen(
 @Composable
 fun BookScreenPreview() {
     BookScreen(
-        onBookClick = {}
+        onNavigate = {}
     )
 }

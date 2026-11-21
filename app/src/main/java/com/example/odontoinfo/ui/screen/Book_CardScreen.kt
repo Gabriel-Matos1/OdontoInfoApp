@@ -1,7 +1,6 @@
 package com.example.odontoinfo.ui.screen
 
-import android.graphics.Paint
-import android.preference.PreferenceActivity
+
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.runtime.Composable
@@ -12,27 +11,18 @@ import com.example.odontoinfo.components.Card
 import com.example.odontoinfo.components.Header
 import com.example.odontoinfo.ui.theme.CinzaClaro
 import com.example.odontoinfo.ui.theme.Verde
-import androidx.compose.foundation.lazy.LazyRow
-import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.layout.Arrangement
-import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import com.example.odontoinfo.R
 import androidx.compose.foundation.layout.BoxWithConstraints
-import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.size
-import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.material3.Button
-import androidx.compose.material3.Text
-import androidx.compose.material3.Icon
-import androidx.compose.ui.res.painterResource
+import androidx.navigation.Navigator
 import com.example.odontoinfo.components.Button_Comeback
 import com.example.odontoinfo.components.Button_Foward
+import com.example.odontoinfo.components.SessionTitle
 import com.example.odontoinfo.ui.theme.Button_Back_Foward_Color
 
 @Composable
@@ -79,15 +69,17 @@ fun Carrosel_Cards() {
 }
 @Composable
 fun Book_CardScreen(
-    onClickMenuInformation: () -> Unit
+    onClickMenuInformation: () -> Unit,
+    onNavigate: (String) -> Unit
 ) {
     Column(
         modifier = Modifier.fillMaxWidth()
     ) {
         Header()
+        SessionTitle(title = "CDAS", onBackClick = {onNavigate("Book_InformationScreen") })
+
         Carrosel_Cards()
-        Button_Comeback("Voltar", Button_Back_Foward_Color,onClickMenuInformation )
-        Button_Foward("Informações Unificadas", Button_Back_Foward_Color,onClickMenuInformation )
+        Button_Foward("Informações Unificadas", Button_Back_Foward_Color, onClickFunction = {onNavigate("Book_TabelaIcdasScreen")})
     }
 }
 
@@ -95,6 +87,7 @@ fun Book_CardScreen(
 @Composable
 fun Book_CardScreenPreview() {
     Book_CardScreen(
-        onClickMenuInformation = {}
+        onClickMenuInformation = {},
+        onNavigate = {}
     )
 }

@@ -4,7 +4,6 @@ package com.example.odontoinfo.ui.screen
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
-import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
@@ -104,11 +103,23 @@ fun TabelaIcdasScreen(
                 codigos = caries
             )
         }
-        Row(modifier = Modifier
-            .fillMaxWidth()
+        Row(
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(horizontal = 16.dp, vertical = 8.dp),
+            horizontalArrangement = Arrangement.spacedBy(12.dp)
         ) {
-            Button_Comeback("Voltar", Button_Back_Foward_Color, OnClickBackInformation)
-            Button_Foward("CARDS", Button_Back_Foward_Color, OnClickBackInformation)
+            Button_Comeback(
+                "Voltar",
+                Button_Back_Foward_Color,
+                OnClickBackInformation
+            )
+
+            Button_Foward(
+                "CARDS",
+                Button_Back_Foward_Color,
+                onClickNextCards
+            )
         }
     }
 }

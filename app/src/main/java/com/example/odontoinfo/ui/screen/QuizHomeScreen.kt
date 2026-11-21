@@ -1,32 +1,33 @@
 package com.example.odontoinfo.ui.screen
 
-
-import androidx.compose.material3.Button
-import androidx.compose.material3.Text
 import androidx.compose.foundation.layout.Column
+import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.tooling.preview.Preview
 import com.example.odontoinfo.components.Header
+import com.example.odontoinfo.components.MenuItemsContainer
+import com.example.odontoinfo.components.SessionTitle
+import com.example.odontoinfo.components.Text_SubTitle_Style
+import com.example.odontoinfo.models.ItemMenu
 
 @Composable
 fun QuizHomeScreen(
-    onQuizHomeClick: () -> Unit
+    onNavigate: (String) -> Unit
 ) {
+
+    val buttonList = listOf(
+        ItemMenu("Quiz rápido", "QuickQuizHomeScreen"),
+        ItemMenu("Ranking Tentativas", "EmConstrucaoScreen")
+    )
+
     Column {
         Header()
-        Text("\n\nQuiz")
-        Button(onClick = onQuizHomeClick) {
-            Text("Quiz rápido")
-        }
+        SessionTitle(title = "Quiz", onBackClick = {onNavigate("HomeScreen") })
 
-        Text("\nRacking de tentativas")
-        Button(onClick = onQuizHomeClick) {
-            Text("Ir para página Ramcking de tentativas")
-        }
-        Text("\nSessão quiz por tempo")
-        Button(onClick = onQuizHomeClick){
-            Text("Ir quiz por tempo")
-        }
+        MenuItemsContainer(
+            itens = buttonList,
+            onNavigate = onNavigate
+        )
     }
 }
 
@@ -34,6 +35,6 @@ fun QuizHomeScreen(
 @Composable
 fun QuizHomeScreenPreview() {
     QuizHomeScreen(
-        onQuizHomeClick = {}
+        onNavigate = {}
     )
 }
