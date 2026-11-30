@@ -4,6 +4,7 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
+
 import com.example.odontoinfo.components.Header
 
 import io.github.sceneview.SceneView
@@ -11,26 +12,34 @@ import io.github.sceneview.rememberCameraManipulator
 import io.github.sceneview.rememberEngine
 import io.github.sceneview.rememberModelInstance
 import io.github.sceneview.rememberModelLoader
-import io.github.sceneview.node.ModelNode
 
 @Composable
-fun DentalModelScreen() {
+fun ModelArcInfScreen() {
 
     val engine = rememberEngine()
     val modelLoader = rememberModelLoader(engine)
 
-    Column(){
+    Column(
+        modifier = Modifier.fillMaxSize()
+    ) {
+
         Header()
+
         SceneView(
-            modifier = Modifier.fillMaxSize(),
+            modifier = Modifier
+                .fillMaxSize()
+                .weight(1f),
+
             engine = engine,
             modelLoader = modelLoader,
             cameraManipulator = rememberCameraManipulator()
         ) {
+
             rememberModelInstance(
                 modelLoader,
-                "models/arcada.stl"
+                "models/arcada_dentaria_inferior.glb"
             )?.let { model ->
+
                 ModelNode(
                     modelInstance = model,
                     scaleToUnits = 1.0f

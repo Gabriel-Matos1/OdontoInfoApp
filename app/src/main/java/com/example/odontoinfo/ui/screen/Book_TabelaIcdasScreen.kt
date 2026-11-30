@@ -39,7 +39,7 @@ private data class CodigoIcdas(
 )
 
 @Composable
-fun TabelaIcdasScreen(
+fun Book_TabelaIcdasScreen(
     OnClickBackInformation: () -> Unit,
     onClickNextCards: () -> Unit
 
@@ -250,6 +250,6 @@ private fun TabelaIcdas(
 @Preview(showBackground = true)
 @Composable
 fun TableScreenPreview(){
-    TabelaIcdasScreen(OnClickBackInformation = {}, onClickNextCards = {})
+    Book_TabelaIcdasScreen(OnClickBackInformation = {}, onClickNextCards = {})
 
 }

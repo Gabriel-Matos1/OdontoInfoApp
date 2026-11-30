@@ -26,7 +26,7 @@ fun Book_InformationScreen(
             "Tabelas gerais",
             "Book_TabelaIcdasScreen"
         )
-    )
+        )
 
     Column(
         modifier = Modifier.fillMaxSize()

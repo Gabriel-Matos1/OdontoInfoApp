@@ -1,7 +1,7 @@
 package com.example.odontoinfo.ui.screen
 
-import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
@@ -15,31 +15,36 @@ import com.example.odontoinfo.models.ItemMenu
 
 @Composable
 fun HomeScreen(
-    onHomeClick: () -> Unit,
-    onBookClick: () -> Unit,
-    onQuizHomeClick: () -> Unit,
     onNavigate: (String) -> Unit
 ) {
 
     val buttonSession3D = listOf(
         ItemMenu(
             Text_Item = "Conjuntos Completos",
-            Route_Item = "DentalModelScreen"
+            Route_Item = "ModelArcCompleteScreen"
         ),
         ItemMenu(
-            Text_Item = "Dentes Unitários",
-            Route_Item = "DentalModelScreen"
+            Text_Item = "Cranio",
+            Route_Item = "ModelSkulScreen"
+        ),
+        ItemMenu(
+            Text_Item = "Mais modelos",
+            Route_Item = "ModelSkulScreen"
         )
     )
 
     val buttonSessionInformation = listOf(
         ItemMenu(
             Text_Item = "Informação sobre ICDAS",
-            Route_Item = "BookScreen"
+            Route_Item = "Book_InformationScreen"
         ),
         ItemMenu(
-            Text_Item = "Informação sobre Cáries Geral",
-            Route_Item = "Book_InformationScreen"
+            Text_Item = "Biblioteca",
+            Route_Item = "Book_BibliotecaScreen"
+        ),
+        ItemMenu(
+            Text_Item = "Mais informações",
+            Route_Item = "BookScreen"
         )
     )
 
@@ -47,22 +52,53 @@ fun HomeScreen(
         ItemMenu(
             Text_Item = "Quiz Rápido",
             Route_Item = "QuickQuizHomeScreen"
+        ),
+        ItemMenu(
+            Text_Item = "Mais jogos",
+            Route_Item = "QuizHomeScreen"
         )
     )
 
-    Column(modifier = Modifier.fillMaxWidth()) {
-        Header()
+    LazyColumn(
+        modifier = Modifier.fillMaxWidth()
+    ) {
 
-        Text_SubTitle_Style(stringResource(R.string.sessao_3D))
-        MenuItemsContainer(buttonSession3D, onNavigate = onNavigate)
+        item {
+            Header()
+        }
 
-        Text_SubTitle_Style(stringResource(R.string.sessao_Book))
-        MenuItemsContainer(buttonSessionInformation, onNavigate = onNavigate)
+        item {
+            Text_SubTitle_Style(stringResource(R.string.sessao_3D))
+        }
 
-        Text_SubTitle_Style(stringResource(R.string.sessao_Quiz))
-        MenuItemsContainer(buttonSessionQuiz, onNavigate = onNavigate)
-        Text_SubTitle_Style("\n\n")
+        item {
+            MenuItemsContainer(
+                buttonSession3D,
+                onNavigate = onNavigate
+            )
+        }
 
+        item {
+            Text_SubTitle_Style(stringResource(R.string.sessao_Book))
+        }
+
+        item {
+            MenuItemsContainer(
+                buttonSessionInformation,
+                onNavigate = onNavigate
+            )
+        }
+
+        item {
+            Text_SubTitle_Style(stringResource(R.string.sessao_Quiz))
+        }
+
+        item {
+            MenuItemsContainer(
+                buttonSessionQuiz,
+                onNavigate = onNavigate
+            )
+        }
     }
 }
 
@@ -70,9 +106,6 @@ fun HomeScreen(
 @Composable
 fun HomeScreenPreview() {
     HomeScreen(
-        onHomeClick = {},
-        onBookClick = {},
-        onQuizHomeClick = {},
         onNavigate = {}
     )
 }

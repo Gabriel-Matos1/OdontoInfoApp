@@ -20,8 +20,8 @@ fun BookScreen(
             "Book_InformationScreen"
         ),
         ItemMenu(
-            "Artigos Relacionados",
-            "EmConstrucaoScreen"
+            "Biblioteca",
+            "Book_BibliotecaScreen"
         )
     )
 
