@@ -21,15 +21,15 @@ fun HomeScreen(
     val buttonSession3D = listOf(
         ItemMenu(
             Text_Item = "Conjuntos Completos",
-            Route_Item = "ModelArcCompleteScreen"
+            Route_Item = "Model_ArcCompleteScreen"
         ),
         ItemMenu(
             Text_Item = "Cranio",
-            Route_Item = "ModelSkulScreen"
+            Route_Item = "Model_SkulScreen"
         ),
         ItemMenu(
             Text_Item = "Mais modelos",
-            Route_Item = "ModelSkulScreen"
+            Route_Item = "Model_SkulScreen"
         )
     )
 
@@ -44,18 +44,18 @@ fun HomeScreen(
         ),
         ItemMenu(
             Text_Item = "Mais informações",
-            Route_Item = "BookScreen"
+            Route_Item = "Book_HomeScreen"
         )
     )
 
     val buttonSessionQuiz = listOf(
         ItemMenu(
             Text_Item = "Quiz Rápido",
-            Route_Item = "QuickQuizHomeScreen"
+            Route_Item = "Quiz_QuickHomeScreen"
         ),
         ItemMenu(
             Text_Item = "Mais jogos",
-            Route_Item = "QuizHomeScreen"
+            Route_Item = "Quiz_HomeScreen"
         )
     )
 
@@ -67,6 +67,16 @@ fun HomeScreen(
             Header()
         }
 
+        item {
+            Text_SubTitle_Style(stringResource(R.string.sessao_Quiz))
+        }
+
+        item {
+            MenuItemsContainer(
+                buttonSessionQuiz,
+                onNavigate = onNavigate
+            )
+        }
         item {
             Text_SubTitle_Style(stringResource(R.string.sessao_3D))
         }
@@ -89,16 +99,7 @@ fun HomeScreen(
             )
         }
 
-        item {
-            Text_SubTitle_Style(stringResource(R.string.sessao_Quiz))
-        }
 
-        item {
-            MenuItemsContainer(
-                buttonSessionQuiz,
-                onNavigate = onNavigate
-            )
-        }
     }
 }
 

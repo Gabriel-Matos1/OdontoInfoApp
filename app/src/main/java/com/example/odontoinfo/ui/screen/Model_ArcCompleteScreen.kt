@@ -14,7 +14,7 @@ import io.github.sceneview.rememberModelInstance
 import io.github.sceneview.rememberModelLoader
 
 @Composable
-fun ModelArcSupScreen() {
+fun Model_ArcCompleteScreen() {
 
     val engine = rememberEngine()
     val modelLoader = rememberModelLoader(engine)
@@ -37,7 +37,7 @@ fun ModelArcSupScreen() {
 
             rememberModelInstance(
                 modelLoader,
-                "models/arcada_dentaria_superior.glb"
+                "models/arcada_dentaria_completa.glb"
             )?.let { model ->
 
                 ModelNode(

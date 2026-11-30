@@ -9,7 +9,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.painterResource
-import androidx.compose.ui.tooling.preview.Preview
+
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.currentBackStackEntryAsState
@@ -51,9 +51,9 @@ fun AppNavigation() {
                 )
 
                 NavigationBarItem(
-                    selected = currentRoute == "BookScreen",
+                    selected = currentRoute == "Book_HomeScreen",
                     onClick = {
-                        navController.navigate("BookScreen") {
+                        navController.navigate("Book_HomeScreen") {
                             launchSingleTop = true
                         }
                     },
@@ -66,9 +66,9 @@ fun AppNavigation() {
                 )
 
                 NavigationBarItem(
-                    selected = currentRoute == "ModelListScreen",
+                    selected = currentRoute == "Model_ListScreen",
                     onClick = {
-                        navController.navigate("ModelListScreen") {
+                        navController.navigate("Model_ListScreen") {
                             launchSingleTop = true
                         }
                     },
@@ -81,9 +81,9 @@ fun AppNavigation() {
                 )
 
                 NavigationBarItem(
-                    selected = currentRoute == "QuizHomeScreen",
+                    selected = currentRoute == "Quiz_HomeScreen",
                     onClick = {
-                        navController.navigate("QuizHomeScreen") {
+                        navController.navigate("Quiz_HomeScreen") {
                             launchSingleTop = true
                         }
                     },
@@ -91,6 +91,21 @@ fun AppNavigation() {
                         Icon(
                             painter = painterResource(R.drawable.icon_game),
                             contentDescription = "Quiz"
+                        )
+                    }
+                )
+
+                NavigationBarItem(
+                    selected = currentRoute == "Profile_HomeScreen",
+                    onClick = {
+                        navController.navigate("Profile_HomeScreen") {
+                            launchSingleTop = true
+                        }
+                    },
+                    icon = {
+                        Icon(
+                            painter = painterResource(R.drawable.icon_profile),
+                            contentDescription = "Profile icon"
                         )
                     }
                 )
@@ -123,33 +138,32 @@ fun AppNavigation() {
             }
 
             // Modelos 3D
-            composable("ModelListScreen") {
-                ModelListScreen(
+            composable("Model_ListScreen") {
+                Model_ListScreen(
                     onNavigate = { route ->
                         navController.navigate(route)
                     }
                 )
             }
 
-            composable("ModelSkulScreen") {
-                ModelSkulScreen()
+            composable("Model_SkullScreen") {
+                Model_SkullScreen()
             }
 
-            composable("ModelArcCompleteScreen") {
-                ModelArcCompleteScreen()
+            composable("Model_ArcCompleteScreen") {
+                Model_ArcCompleteScreen()
             }
 
-            composable("ModelArcSupScreen") {
-                ModelArcSupScreen()
+            composable("Model_ArcSupScreen") {
+                Model_ArcSupScreen()
             }
 
-            composable("ModelArcInfScreen") {
-                ModelArcInfScreen()
+            composable("Model_ArcInfScreen") {
+                Model_ArcInfScreen()
             }
 
-            // Informações
-            composable("BookScreen") {
-                BookScreen(
+            composable("Book_HomeScreen") {
+                Book_HomeScreen(
                     onNavigate = { route ->
                         navController.navigate(route)
                     }
@@ -197,16 +211,23 @@ fun AppNavigation() {
                 )
             }
 
-            composable("QuizHomeScreen") {
-                QuizHomeScreen(
+            composable("Quiz_HomeScreen") {
+                Quiz_HomeScreen(
                     onNavigate = { route ->
                         navController.navigate(route)
                     }
                 )
             }
 
-            composable("QuickQuizHomeScreen") {
-                QuickQuizScreen(
+            composable("Quiz_QuickHomeScreen") {
+                Quiz_QuickScreen (
+                    onNavigate = { route ->
+                        navController.navigate(route)
+                    }
+                )
+            }
+            composable("Profile_HomeScreen") {
+                Profile_HomeScreen (
                     onNavigate = { route ->
                         navController.navigate(route)
                     }

@@ -17,7 +17,7 @@ import com.example.odontoinfo.components.Header
 import com.example.odontoinfo.components.SessionTitle
 
 @Composable
-fun ProfileScreen(
+fun Profile_HomeScreen(
     onNavigate: (String) -> Unit
 ) {
     Column(
@@ -67,7 +67,7 @@ fun ProfileScreen(
 @Preview(showBackground = true)
 @Composable
 fun ProfileScreenPreview() {
-    ProfileScreen(
+    Profile_HomeScreen(
         onNavigate = {}
     )
 }

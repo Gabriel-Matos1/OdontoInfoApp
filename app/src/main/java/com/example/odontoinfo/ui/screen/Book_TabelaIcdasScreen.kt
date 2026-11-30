@@ -167,7 +167,6 @@ private fun TabelaIcdas(
                 )
         ) {
 
-            // Cabeçalho da tabela
             Row(
                 modifier = Modifier
                     .fillMaxWidth()

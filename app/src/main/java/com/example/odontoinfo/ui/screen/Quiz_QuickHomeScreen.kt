@@ -294,7 +294,7 @@ fun Game(
 }
 
 @Composable
-fun QuickQuizScreen(
+fun Quiz_QuickScreen(
     onNavigate: (String) -> Unit
 ) {
 
@@ -307,7 +307,7 @@ fun QuickQuizScreen(
         SessionTitle(
             title = "Quiz Rápido",
             onBackClick = {
-                onNavigate("QuizHomeScreen")
+                onNavigate("Quiz_HomeScreen")
             }
         )
 
@@ -320,9 +320,9 @@ fun QuickQuizScreen(
 
 @Preview(showBackground = true)
 @Composable
-fun QuickQuizScreenPreview() {
+fun Quiz_QuickScreenPreview() {
 
-    QuickQuizScreen(
+    Quiz_QuickScreen(
         onNavigate = {}
     )
 }

@@ -37,7 +37,7 @@ fun Book_InformationScreen(
         SessionTitle(
             title = "Informações",
             onBackClick = {
-                onNavigate("BookScreen")
+                onNavigate("Book_HomeScreen")
             }
         )
 

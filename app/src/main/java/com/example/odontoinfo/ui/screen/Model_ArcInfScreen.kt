@@ -14,7 +14,7 @@ import io.github.sceneview.rememberModelInstance
 import io.github.sceneview.rememberModelLoader
 
 @Composable
-fun ModelArcInfScreen() {
+fun Model_ArcInfScreen() {
 
     val engine = rememberEngine()
     val modelLoader = rememberModelLoader(engine)

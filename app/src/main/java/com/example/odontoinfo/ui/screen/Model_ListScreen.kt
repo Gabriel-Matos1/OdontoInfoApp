@@ -11,24 +11,36 @@ import androidx.compose.foundation.layout.fillMaxSize
 import com.example.odontoinfo.components.SessionTitle
 
 @Composable
-fun BookScreen(
+fun Model_ListScreen(
     onNavigate: (String) -> Unit
 ) {
     val buttonList = listOf(
         ItemMenu(
-            "Classificação CDAS",
-            "Book_InformationScreen"
+            "Cranio",
+            "Model_SkullScreen"
         ),
         ItemMenu(
-            "Biblioteca",
-            "Book_BibliotecaScreen"
+            "Arcada dentária Completa",
+            "Model_ArcCompleteScreen"
+        ),
+        ItemMenu(
+            "Arcada dentária Superior",
+            "Model_ArcSupScreen"
+        ),
+        ItemMenu(
+            "Arcada dentária Inferior",
+            "Model_ArcInfScreen"
+        ),
+        ItemMenu(
+            "Dentes",
+            "EmConstrucaoScreen"
         )
     )
 
     Column (modifier = Modifier.fillMaxSize()) {
         Header()
         SessionTitle(
-            title = "Informações",
+            title = "Modelos 3D",
             onBackClick = {
                 onNavigate("HomeScreen")
             }
@@ -42,8 +54,8 @@ fun BookScreen(
 
 @Preview(showBackground = true)
 @Composable
-fun BookScreenPreview() {
-    BookScreen(
+fun ModelListScreenPreview() {
+    Model_ListScreen(
         onNavigate = {}
     )
 }

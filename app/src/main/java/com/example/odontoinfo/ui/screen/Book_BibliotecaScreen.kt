@@ -44,7 +44,7 @@ fun Book_BibliotecaScreen(
         SessionTitle(
             title = "Biblioteca",
             onBackClick = {
-                onNavigate("BookScreen")
+                onNavigate("Book_HomeScreen")
             }
         )
         if (erro != null) {
