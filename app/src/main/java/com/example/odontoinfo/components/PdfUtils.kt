@@ -1,6 +1,5 @@
 package com.example.odontoinfo.components
 
-
 import android.content.Context
 import android.content.Intent
 import androidx.core.content.FileProvider
@@ -11,13 +10,19 @@ fun abrirPdfExterno(context: Context, nomeArquivo: String) {
     val arquivoAsset = "books/pdfs/$nomeArquivo"
 
     val pasta = File(context.cacheDir, "pdfs")
-    pasta.mkdirs()
+
+    if (!pasta.exists()) {
+        pasta.mkdirs()
+    }
 
     val arquivoPdf = File(pasta, nomeArquivo)
 
-    context.assets.open(arquivoAsset).use { input ->
-        arquivoPdf.outputStream().use { output ->
-            input.copyTo(output)
+    if (!arquivoPdf.exists() || arquivoPdf.length() == 0L) {
+
+        context.assets.open(arquivoAsset).use { input ->
+            arquivoPdf.outputStream().use { output ->
+                input.copyTo(output)
+            }
         }
     }
 

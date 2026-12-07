@@ -5,91 +5,807 @@
       "respostaCorreta": 0
     },
     {
-      "imagem": "dente_0_112.jpeg",
-      "respostaCorreta": 0
-    },
-    {
-      "imagem": "dente_0_113.png",
-      "respostaCorreta": 0
-    },
-    {
-      "imagem": "dente_1_114.png",
+      "imagem": "dente_1_032.webp",
       "respostaCorreta": 1
     },
     {
-      "imagem": "dente_1_115.png",
+      "imagem": "dente_1_071.webp",
       "respostaCorreta": 1
     },
     {
-      "imagem": "dente_1_116.png",
+      "imagem": "dente_1_117.webp",
       "respostaCorreta": 1
     },
     {
-      "imagem": "dente_2_117.png",
+      "imagem": "dente_1_125.webp",
+      "respostaCorreta": 1
+    },
+    {
+      "imagem": "dente_1_131.webp",
+      "respostaCorreta": 1
+    },
+    {
+      "imagem": "dente_1_139.webp",
+      "respostaCorreta": 1
+    },
+    {
+      "imagem": "dente_1_142.webp",
+      "respostaCorreta": 1
+    },
+    {
+      "imagem": "dente_1_147.webp",
+      "respostaCorreta": 1
+    },
+    {
+      "imagem": "dente_1_198.webp",
+      "respostaCorreta": 1
+    },
+    {
+      "imagem": "dente_1_200.webp",
+      "respostaCorreta": 1
+    },
+    {
+      "imagem": "dente_1_248.webp",
+      "respostaCorreta": 1
+    },
+    {
+      "imagem": "dente_1_259.webp",
+      "respostaCorreta": 1
+    },
+    {
+      "imagem": "dente_1_260.webp",
+      "respostaCorreta": 1
+    },
+    {
+      "imagem": "dente_1_324.webp",
+      "respostaCorreta": 1
+    },
+    {
+      "imagem": "dente_1_358.webp",
+      "respostaCorreta": 1
+    },
+    {
+      "imagem": "dente_1_399.webp",
+      "respostaCorreta": 1
+    },
+    {
+      "imagem": "dente_1_438.webp",
+      "respostaCorreta": 1
+    },
+    {
+      "imagem": "dente_1_558.webp",
+      "respostaCorreta": 1
+    },
+    {
+      "imagem": "dente_1_610.webp",
+      "respostaCorreta": 1
+    },
+    {
+      "imagem": "dente_1_611.webp",
+      "respostaCorreta": 1
+    },
+    {
+      "imagem": "dente_1_612.webp",
+      "respostaCorreta": 1
+    },
+    {
+      "imagem": "dente_1_662.webp",
+      "respostaCorreta": 1
+    },
+    {
+      "imagem": "dente_1_685.webp",
+      "respostaCorreta": 1
+    },
+    {
+      "imagem": "dente_1_719.webp",
+      "respostaCorreta": 1
+    },
+    {
+      "imagem": "dente_1_739.webp",
+      "respostaCorreta": 1
+    },
+    {
+      "imagem": "dente_1_779.webp",
+      "respostaCorreta": 1
+    },
+    {
+      "imagem": "dente_1_805.webp",
+      "respostaCorreta": 1
+    },
+    {
+      "imagem": "dente_1_817.webp",
+      "respostaCorreta": 1
+    },
+    {
+      "imagem": "dente_1_870.webp",
+      "respostaCorreta": 1
+    },
+    {
+      "imagem": "dente_1_876.webp",
+      "respostaCorreta": 1
+    },
+    {
+      "imagem": "dente_1_911.webp",
+      "respostaCorreta": 1
+    },
+    {
+      "imagem": "dente_1_914.webp",
+      "respostaCorreta": 1
+    },
+    {
+      "imagem": "dente_1_918.webp",
+      "respostaCorreta": 1
+    },
+    {
+      "imagem": "dente_1_935.webp",
+      "respostaCorreta": 1
+    },
+    {
+      "imagem": "dente_1_937.webp",
+      "respostaCorreta": 1
+    },
+    {
+      "imagem": "dente_1_966.webp",
+      "respostaCorreta": 1
+    },
+    {
+      "imagem": "dente_1_975.webp",
+      "respostaCorreta": 1
+    },
+    {
+      "imagem": "dente_2_015.webp",
       "respostaCorreta": 2
     },
     {
-      "imagem": "dente_2_118.png",
+      "imagem": "dente_2_036.webp",
       "respostaCorreta": 2
     },
     {
-      "imagem": "dente_2_119.jpeg",
+      "imagem": "dente_2_038.webp",
       "respostaCorreta": 2
     },
     {
-      "imagem": "dente_2_120.jpeg",
+      "imagem": "dente_2_068.webp",
       "respostaCorreta": 2
     },
     {
-      "imagem": "dente_3_121.png",
+      "imagem": "dente_2_098.webp",
+      "respostaCorreta": 2
+    },
+    {
+      "imagem": "dente_2_165.webp",
+      "respostaCorreta": 2
+    },
+    {
+      "imagem": "dente_2_233.webp",
+      "respostaCorreta": 2
+    },
+    {
+      "imagem": "dente_2_237.webp",
+      "respostaCorreta": 2
+    },
+    {
+      "imagem": "dente_2_279.webp",
+      "respostaCorreta": 2
+    },
+    {
+      "imagem": "dente_2_308.webp",
+      "respostaCorreta": 2
+    },
+    {
+      "imagem": "dente_2_408.webp",
+      "respostaCorreta": 2
+    },
+    {
+      "imagem": "dente_2_410.webp",
+      "respostaCorreta": 2
+    },
+    {
+      "imagem": "dente_2_417.webp",
+      "respostaCorreta": 2
+    },
+    {
+      "imagem": "dente_2_471.webp",
+      "respostaCorreta": 2
+    },
+    {
+      "imagem": "dente_2_634.webp",
+      "respostaCorreta": 2
+    },
+    {
+      "imagem": "dente_2_643.webp",
+      "respostaCorreta": 2
+    },
+    {
+      "imagem": "dente_2_681.webp",
+      "respostaCorreta": 2
+    },
+    {
+      "imagem": "dente_2_692.webp",
+      "respostaCorreta": 2
+    },
+    {
+      "imagem": "dente_2_768.webp",
+      "respostaCorreta": 2
+    },
+    {
+      "imagem": "dente_2_776.webp",
+      "respostaCorreta": 2
+    },
+    {
+      "imagem": "dente_2_785.webp",
+      "respostaCorreta": 2
+    },
+    {
+      "imagem": "dente_2_831.webp",
+      "respostaCorreta": 2
+    },
+    {
+      "imagem": "dente_2_834.webp",
+      "respostaCorreta": 2
+    },
+    {
+      "imagem": "dente_2_859.webp",
+      "respostaCorreta": 2
+    },
+    {
+      "imagem": "dente_2_868.webp",
+      "respostaCorreta": 2
+    },
+    {
+      "imagem": "dente_2_871.webp",
+      "respostaCorreta": 2
+    },
+    {
+      "imagem": "dente_2_884.webp",
+      "respostaCorreta": 2
+    },
+    {
+      "imagem": "dente_2_906.webp",
+      "respostaCorreta": 2
+    },
+    {
+      "imagem": "dente_2_907.webp",
+      "respostaCorreta": 2
+    },
+    {
+      "imagem": "dente_2_931.webp",
+      "respostaCorreta": 2
+    },
+    {
+      "imagem": "dente_2_948.webp",
+      "respostaCorreta": 2
+    },
+    {
+      "imagem": "dente_2_983.webp",
+      "respostaCorreta": 2
+    },
+    {
+      "imagem": "dente_2_985.webp",
+      "respostaCorreta": 2
+    },
+    {
+      "imagem": "dente_2_990.webp",
+      "respostaCorreta": 2
+    },
+    {
+      "imagem": "dente_3_008.webp",
       "respostaCorreta": 3
     },
     {
-      "imagem": "dente_3_123.jpeg",
+      "imagem": "dente_3_015.webp",
       "respostaCorreta": 3
     },
     {
-      "imagem": "dente_3_124.png",
+      "imagem": "dente_3_032.webp",
       "respostaCorreta": 3
     },
     {
-      "imagem": "dente_4_125.png",
+      "imagem": "dente_3_138.webp",
+      "respostaCorreta": 3
+    },
+    {
+      "imagem": "dente_3_155.webp",
+      "respostaCorreta": 3
+    },
+    {
+      "imagem": "dente_3_194.webp",
+      "respostaCorreta": 3
+    },
+    {
+      "imagem": "dente_3_203.webp",
+      "respostaCorreta": 3
+    },
+    {
+      "imagem": "dente_3_210.webp",
+      "respostaCorreta": 3
+    },
+    {
+      "imagem": "dente_3_220.webp",
+      "respostaCorreta": 3
+    },
+    {
+      "imagem": "dente_3_276.webp",
+      "respostaCorreta": 3
+    },
+    {
+      "imagem": "dente_3_280.webp",
+      "respostaCorreta": 3
+    },
+    {
+      "imagem": "dente_3_360.webp",
+      "respostaCorreta": 3
+    },
+    {
+      "imagem": "dente_3_371.webp",
+      "respostaCorreta": 3
+    },
+    {
+      "imagem": "dente_3_375.webp",
+      "respostaCorreta": 3
+    },
+    {
+      "imagem": "dente_3_406.webp",
+      "respostaCorreta": 3
+    },
+    {
+      "imagem": "dente_3_443.webp",
+      "respostaCorreta": 3
+    },
+    {
+      "imagem": "dente_3_458.webp",
+      "respostaCorreta": 3
+    },
+    {
+      "imagem": "dente_3_551.webp",
+      "respostaCorreta": 3
+    },
+    {
+      "imagem": "dente_3_555.webp",
+      "respostaCorreta": 3
+    },
+    {
+      "imagem": "dente_3_591.webp",
+      "respostaCorreta": 3
+    },
+    {
+      "imagem": "dente_3_596.webp",
+      "respostaCorreta": 3
+    },
+    {
+      "imagem": "dente_3_621.webp",
+      "respostaCorreta": 3
+    },
+    {
+      "imagem": "dente_3_671.webp",
+      "respostaCorreta": 3
+    },
+    {
+      "imagem": "dente_3_787.webp",
+      "respostaCorreta": 3
+    },
+    {
+      "imagem": "dente_3_839.webp",
+      "respostaCorreta": 3
+    },
+    {
+      "imagem": "dente_3_868.webp",
+      "respostaCorreta": 3
+    },
+    {
+      "imagem": "dente_3_881.webp",
+      "respostaCorreta": 3
+    },
+    {
+      "imagem": "dente_3_896.webp",
+      "respostaCorreta": 3
+    },
+    {
+      "imagem": "dente_3_912.webp",
+      "respostaCorreta": 3
+    },
+    {
+      "imagem": "dente_3_933.webp",
+      "respostaCorreta": 3
+    },
+    {
+      "imagem": "dente_3_972.webp",
+      "respostaCorreta": 3
+    },
+    {
+      "imagem": "dente_4_054.webp",
       "respostaCorreta": 4
     },
     {
-      "imagem": "dente_4_126.jpeg",
+      "imagem": "dente_4_065.webp",
       "respostaCorreta": 4
     },
     {
-      "imagem": "dente_4_127.jpeg",
+      "imagem": "dente_4_099.webp",
       "respostaCorreta": 4
     },
     {
-      "imagem": "dente_5_128.jpeg",
+      "imagem": "dente_4_177.webp",
+      "respostaCorreta": 4
+    },
+    {
+      "imagem": "dente_4_190.webp",
+      "respostaCorreta": 4
+    },
+    {
+      "imagem": "dente_4_241.webp",
+      "respostaCorreta": 4
+    },
+    {
+      "imagem": "dente_4_347.webp",
+      "respostaCorreta": 4
+    },
+    {
+      "imagem": "dente_4_370.webp",
+      "respostaCorreta": 4
+    },
+    {
+      "imagem": "dente_4_390.webp",
+      "respostaCorreta": 4
+    },
+    {
+      "imagem": "dente_4_403.webp",
+      "respostaCorreta": 4
+    },
+    {
+      "imagem": "dente_4_431.webp",
+      "respostaCorreta": 4
+    },
+    {
+      "imagem": "dente_4_463.webp",
+      "respostaCorreta": 4
+    },
+    {
+      "imagem": "dente_4_475.webp",
+      "respostaCorreta": 4
+    },
+    {
+      "imagem": "dente_4_528.webp",
+      "respostaCorreta": 4
+    },
+    {
+      "imagem": "dente_4_553.webp",
+      "respostaCorreta": 4
+    },
+    {
+      "imagem": "dente_4_603.webp",
+      "respostaCorreta": 4
+    },
+    {
+      "imagem": "dente_4_617.webp",
+      "respostaCorreta": 4
+    },
+    {
+      "imagem": "dente_4_635.webp",
+      "respostaCorreta": 4
+    },
+    {
+      "imagem": "dente_4_636.webp",
+      "respostaCorreta": 4
+    },
+    {
+      "imagem": "dente_4_663.webp",
+      "respostaCorreta": 4
+    },
+    {
+      "imagem": "dente_4_678.webp",
+      "respostaCorreta": 4
+    },
+    {
+      "imagem": "dente_4_692.webp",
+      "respostaCorreta": 4
+    },
+    {
+      "imagem": "dente_4_707.webp",
+      "respostaCorreta": 4
+    },
+    {
+      "imagem": "dente_4_743.webp",
+      "respostaCorreta": 4
+    },
+    {
+      "imagem": "dente_4_755.webp",
+      "respostaCorreta": 4
+    },
+    {
+      "imagem": "dente_4_787.webp",
+      "respostaCorreta": 4
+    },
+    {
+      "imagem": "dente_4_789.webp",
+      "respostaCorreta": 4
+    },
+    {
+      "imagem": "dente_4_835.webp",
+      "respostaCorreta": 4
+    },
+    {
+      "imagem": "dente_4_842.webp",
+      "respostaCorreta": 4
+    },
+    {
+      "imagem": "dente_4_889.webp",
+      "respostaCorreta": 4
+    },
+    {
+      "imagem": "dente_4_968.webp",
+      "respostaCorreta": 4
+    },
+    {
+      "imagem": "dente_5_008.webp",
       "respostaCorreta": 5
     },
     {
-      "imagem": "dente_5_129.jpeg",
+      "imagem": "dente_5_020.webp",
       "respostaCorreta": 5
     },
     {
-      "imagem": "dente_5_130.jpeg",
+      "imagem": "dente_5_028.webp",
       "respostaCorreta": 5
     },
     {
-      "imagem": "dente_6_131.jpeg",
+      "imagem": "dente_5_033.webp",
+      "respostaCorreta": 5
+    },
+    {
+      "imagem": "dente_5_056.webp",
+      "respostaCorreta": 5
+    },
+    {
+      "imagem": "dente_5_062.webp",
+      "respostaCorreta": 5
+    },
+    {
+      "imagem": "dente_5_069.webp",
+      "respostaCorreta": 5
+    },
+    {
+      "imagem": "dente_5_111.webp",
+      "respostaCorreta": 5
+    },
+    {
+      "imagem": "dente_5_150.webp",
+      "respostaCorreta": 5
+    },
+    {
+      "imagem": "dente_5_181.webp",
+      "respostaCorreta": 5
+    },
+    {
+      "imagem": "dente_5_203.webp",
+      "respostaCorreta": 5
+    },
+    {
+      "imagem": "dente_5_230.webp",
+      "respostaCorreta": 5
+    },
+    {
+      "imagem": "dente_5_236.webp",
+      "respostaCorreta": 5
+    },
+    {
+      "imagem": "dente_5_310.webp",
+      "respostaCorreta": 5
+    },
+    {
+      "imagem": "dente_5_312.webp",
+      "respostaCorreta": 5
+    },
+    {
+      "imagem": "dente_5_386.webp",
+      "respostaCorreta": 5
+    },
+    {
+      "imagem": "dente_5_401.webp",
+      "respostaCorreta": 5
+    },
+    {
+      "imagem": "dente_5_412.webp",
+      "respostaCorreta": 5
+    },
+    {
+      "imagem": "dente_5_455.webp",
+      "respostaCorreta": 5
+    },
+    {
+      "imagem": "dente_5_504.webp",
+      "respostaCorreta": 5
+    },
+    {
+      "imagem": "dente_5_523.webp",
+      "respostaCorreta": 5
+    },
+    {
+      "imagem": "dente_5_550.webp",
+      "respostaCorreta": 5
+    },
+    {
+      "imagem": "dente_5_566.webp",
+      "respostaCorreta": 5
+    },
+    {
+      "imagem": "dente_5_625.webp",
+      "respostaCorreta": 5
+    },
+    {
+      "imagem": "dente_5_661.webp",
+      "respostaCorreta": 5
+    },
+    {
+      "imagem": "dente_5_716.webp",
+      "respostaCorreta": 5
+    },
+    {
+      "imagem": "dente_5_724.webp",
+      "respostaCorreta": 5
+    },
+    {
+      "imagem": "dente_5_772.webp",
+      "respostaCorreta": 5
+    },
+    {
+      "imagem": "dente_5_885.webp",
+      "respostaCorreta": 5
+    },
+    {
+      "imagem": "dente_5_928.webp",
+      "respostaCorreta": 5
+    },
+    {
+      "imagem": "dente_5_946.webp",
+      "respostaCorreta": 5
+    },
+    {
+      "imagem": "dente_5_947.webp",
+      "respostaCorreta": 5
+    },
+    {
+      "imagem": "dente_5_951.webp",
+      "respostaCorreta": 5
+    },
+    {
+      "imagem": "dente_6_007.webp",
       "respostaCorreta": 6
     },
     {
-      "imagem": "dente_6_132.png",
+      "imagem": "dente_6_026.webp",
       "respostaCorreta": 6
     },
     {
-      "imagem": "dente_6_133.png",
+      "imagem": "dente_6_127.webp",
       "respostaCorreta": 6
     },
     {
-      "imagem": "dente_6_134.png",
+      "imagem": "dente_6_187.webp",
+      "respostaCorreta": 6
+    },
+    {
+      "imagem": "dente_6_192.webp",
+      "respostaCorreta": 6
+    },
+    {
+      "imagem": "dente_6_194.webp",
+      "respostaCorreta": 6
+    },
+    {
+      "imagem": "dente_6_217.webp",
+      "respostaCorreta": 6
+    },
+    {
+      "imagem": "dente_6_268.webp",
+      "respostaCorreta": 6
+    },
+    {
+      "imagem": "dente_6_296.webp",
+      "respostaCorreta": 6
+    },
+    {
+      "imagem": "dente_6_339.webp",
+      "respostaCorreta": 6
+    },
+    {
+      "imagem": "dente_6_404.webp",
+      "respostaCorreta": 6
+    },
+    {
+      "imagem": "dente_6_431.webp",
+      "respostaCorreta": 6
+    },
+    {
+      "imagem": "dente_6_459.webp",
+      "respostaCorreta": 6
+    },
+    {
+      "imagem": "dente_6_510.webp",
+      "respostaCorreta": 6
+    },
+    {
+      "imagem": "dente_6_536.webp",
+      "respostaCorreta": 6
+    },
+    {
+      "imagem": "dente_6_592.webp",
+      "respostaCorreta": 6
+    },
+    {
+      "imagem": "dente_6_595.webp",
+      "respostaCorreta": 6
+    },
+    {
+      "imagem": "dente_6_610.webp",
+      "respostaCorreta": 6
+    },
+    {
+      "imagem": "dente_6_612.webp",
+      "respostaCorreta": 6
+    },
+    {
+      "imagem": "dente_6_657.webp",
+      "respostaCorreta": 6
+    },
+    {
+      "imagem": "dente_6_669.webp",
+      "respostaCorreta": 6
+    },
+    {
+      "imagem": "dente_6_718.webp",
+      "respostaCorreta": 6
+    },
+    {
+      "imagem": "dente_6_728.webp",
+      "respostaCorreta": 6
+    },
+    {
+      "imagem": "dente_6_734.webp",
+      "respostaCorreta": 6
+    },
+    {
+      "imagem": "dente_6_747.webp",
+      "respostaCorreta": 6
+    },
+    {
+      "imagem": "dente_6_752.webp",
+      "respostaCorreta": 6
+    },
+    {
+      "imagem": "dente_6_769.webp",
+      "respostaCorreta": 6
+    },
+    {
+      "imagem": "dente_6_780.webp",
+      "respostaCorreta": 6
+    },
+    {
+      "imagem": "dente_6_785.webp",
+      "respostaCorreta": 6
+    },
+    {
+      "imagem": "dente_6_806.webp",
+      "respostaCorreta": 6
+    },
+    {
+      "imagem": "dente_6_890.webp",
+      "respostaCorreta": 6
+    },
+    {
+      "imagem": "dente_6_906.webp",
+      "respostaCorreta": 6
+    },
+    {
+      "imagem": "dente_6_914.webp",
+      "respostaCorreta": 6
+    },
+    {
+      "imagem": "dente_6_916.webp",
+      "respostaCorreta": 6
+    },
+    {
+      "imagem": "dente_6_953.webp",
       "respostaCorreta": 6
     }
   ]

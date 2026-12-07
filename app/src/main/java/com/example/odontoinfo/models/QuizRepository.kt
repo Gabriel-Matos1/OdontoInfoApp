@@ -1,21 +1,34 @@
 package com.example.odontoinfo.models
 
 import android.content.Context
+import android.graphics.Bitmap
 import android.graphics.BitmapFactory
+import android.util.LruCache
 import androidx.compose.ui.graphics.asImageBitmap
 import org.json.JSONObject
 
 class QuizRepository(private val context: Context) {
 
-    fun carregarDenteAleatorio(): QuizQuestion {
+    private val dentes: List<Tooth> by lazy {
+        carregarDentes()
+    }
 
-        // Lê o arquivo JSON
+    private val tamanhoCache =
+        (Runtime.getRuntime().maxMemory() / 1024 / 8).toInt()
+    private val imagensCache = object : LruCache<String, Bitmap>(tamanhoCache) {
+
+        override fun sizeOf(key: String, bitmap: Bitmap): Int {
+            return bitmap.byteCount / 1024
+        }
+    }
+
+    private fun carregarDentes(): List<Tooth> {
+
         val json = context.assets
             .open("quiz/teeth.json")
             .bufferedReader()
             .use { it.readText() }
 
-        // Obtém a lista de dentes
         val jsonObject = JSONObject(json)
         val dentesJson = jsonObject.getJSONArray("dentes")
 
@@ -23,33 +36,41 @@ class QuizRepository(private val context: Context) {
             throw Exception("Nenhum dente encontrado no JSON.")
         }
 
-        // Converte o JSON em uma lista de objetos Tooth
-        val dentes = mutableListOf<Tooth>()
+        val lista = mutableListOf<Tooth>()
 
         for (i in 0 until dentesJson.length()) {
 
             val item = dentesJson.getJSONObject(i)
 
-            val tooth = Tooth(
-                imagem = item.getString("imagem"),
-                respostaCorreta = item.getInt("respostaCorreta")
+            lista.add(
+                Tooth(
+                    imagem = item.getString("imagem"),
+                    respostaCorreta = item.getInt("respostaCorreta")
+                )
             )
-
-            dentes.add(tooth)
         }
 
-        // Escolhe um dente aleatório
+        return lista
+    }
+
+    fun carregarDenteAleatorio(): QuizQuestion {
+
         val denteEscolhido = dentes.random()
 
-        // Carrega a imagem correspondente
         val caminhoImagem = "quiz/imagens/${denteEscolhido.imagem}"
 
-        val bitmap = context.assets
-            .open(caminhoImagem)
-            .use { BitmapFactory.decodeStream(it) }
-            ?: throw Exception("Não foi possível decodificar: $caminhoImagem")
+        var bitmap = imagensCache.get(caminhoImagem)
 
-        // Retorna a questão com a imagem pronta para exibição
+        if (bitmap == null) {
+
+            bitmap = context.assets
+                .open(caminhoImagem)
+                .use { BitmapFactory.decodeStream(it) }
+                ?: throw Exception("Não foi possível decodificar: $caminhoImagem")
+
+            imagensCache.put(caminhoImagem, bitmap)
+        }
+
         return QuizQuestion(
             tooth = denteEscolhido,
             imagemBitmap = bitmap.asImageBitmap()

@@ -25,11 +25,11 @@ fun HomeScreen(
         ),
         ItemMenu(
             Text_Item = "Cranio",
-            Route_Item = "Model_SkulScreen"
+            Route_Item = "Model_SkullScreen"
         ),
         ItemMenu(
             Text_Item = "Mais modelos",
-            Route_Item = "Model_SkulScreen"
+            Route_Item = "Model_ListScreen"
         )
     )
 

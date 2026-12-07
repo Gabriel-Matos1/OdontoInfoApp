@@ -183,7 +183,6 @@ fun Game(
 
         Spacer(modifier = Modifier.height(8.dp))
 
-        // Imagem do dente
         Box(
             modifier = Modifier
                 .fillMaxWidth()
@@ -213,7 +212,6 @@ fun Game(
 
         Spacer(modifier = Modifier.height(8.dp))
 
-        // Alternativas ou botão de próxima questão/finalização
         if (!respondida) {
 
             AnswerGrid(
@@ -287,6 +285,7 @@ fun Game(
                     Text_SubTitle_Style("Voltar para a página inicial")
                 }
             }
+
         }
 
         Spacer(modifier = Modifier.height(8.dp))

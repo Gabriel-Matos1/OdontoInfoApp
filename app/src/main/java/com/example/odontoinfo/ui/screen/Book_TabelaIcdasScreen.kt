@@ -1,13 +1,16 @@
 package com.example.odontoinfo.ui.screen
 
-
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
@@ -17,16 +20,21 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.example.odontoinfo.R
-import androidx.compose.foundation.layout.height
-import androidx.compose.ui.tooling.preview.Preview
 import com.example.odontoinfo.components.Button_Comeback
 import com.example.odontoinfo.components.Button_Foward
 import com.example.odontoinfo.components.Header
@@ -42,7 +50,6 @@ private data class CodigoIcdas(
 fun Book_TabelaIcdasScreen(
     OnClickBackInformation: () -> Unit,
     onClickNextCards: () -> Unit
-
 ) {
 
     val restauracoes = listOf(
@@ -91,6 +98,8 @@ fun Book_TabelaIcdasScreen(
                 color = Color(0xFF252525)
             )
 
+            ImagemEstagiosIcdas()
+
             TabelaIcdas(
                 titulo = "Primeiro código",
                 subtitulo = "Condição restauradora",
@@ -103,6 +112,7 @@ fun Book_TabelaIcdasScreen(
                 codigos = caries
             )
         }
+
         Row(
             modifier = Modifier
                 .fillMaxWidth()
@@ -124,6 +134,66 @@ fun Book_TabelaIcdasScreen(
     }
 }
 
+@Composable
+private fun ImagemEstagiosIcdas() {
+
+    var mostrarImagem by remember { mutableStateOf(false) }
+
+    Column(
+        modifier = Modifier
+            .fillMaxWidth()
+            .background(
+                color = Color.White,
+                shape = RoundedCornerShape(10.dp)
+            )
+            .border(
+                width = 1.dp,
+                color = Color(0xFFE0E0E0),
+                shape = RoundedCornerShape(10.dp)
+            )
+            .padding(12.dp)
+    ) {
+
+        Row(
+            modifier = Modifier
+                .fillMaxWidth()
+                .clickable {
+                    mostrarImagem = !mostrarImagem
+                },
+            horizontalArrangement = Arrangement.SpaceBetween,
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+
+            Text(
+                text = "Visualizar estágios da cárie",
+                fontWeight = FontWeight.Bold,
+                fontSize = 15.sp,
+                color = Color(0xFF2E7D32)
+            )
+
+            Text(
+                text = if (mostrarImagem) "Ocultar ▲" else "Visualizar ▼",
+                fontSize = 13.sp,
+                fontWeight = FontWeight.Medium,
+                color = Color(0xFF2E7D32)
+            )
+        }
+
+        if (mostrarImagem) {
+
+            Spacer(modifier = Modifier.height(12.dp))
+
+            Image(
+                painter = painterResource(
+                    id = R.drawable.all_carie_stages
+                ),
+                contentDescription = "Imagem ilustrativa dos estágios de cárie ICDAS",
+                modifier = Modifier.fillMaxWidth(),
+                contentScale = ContentScale.FillWidth
+            )
+        }
+    }
+}
 
 @Composable
 private fun TabelaIcdas(
@@ -136,9 +206,11 @@ private fun TabelaIcdas(
         modifier = Modifier.fillMaxWidth(),
         verticalArrangement = Arrangement.spacedBy(8.dp)
     ) {
+
         Column(
             verticalArrangement = Arrangement.spacedBy(4.dp)
         ) {
+
             Text(
                 text = titulo,
                 style = MaterialTheme.typography.titleLarge,
@@ -174,6 +246,7 @@ private fun TabelaIcdas(
                     .padding(vertical = 12.dp, horizontal = 12.dp),
                 verticalAlignment = Alignment.CenterVertically
             ) {
+
                 Text(
                     text = "Código",
                     modifier = Modifier.width(72.dp),
@@ -228,11 +301,12 @@ private fun TabelaIcdas(
                 }
 
                 if (index < codigos.lastIndex) {
+
                     Surface(
                         modifier = Modifier.fillMaxWidth(),
                         color = Color(0xFFEAEAEA)
                     ) {
-                        androidx.compose.foundation.layout.Spacer(
+                        Spacer(
                             modifier = Modifier
                                 .fillMaxWidth()
                                 .height(1.dp)
@@ -241,14 +315,14 @@ private fun TabelaIcdas(
                 }
             }
         }
-
     }
 }
 
-
 @Preview(showBackground = true)
 @Composable
-fun TableScreenPreview(){
-    Book_TabelaIcdasScreen(OnClickBackInformation = {}, onClickNextCards = {})
-
+fun TableScreenPreview() {
+    Book_TabelaIcdasScreen(
+        OnClickBackInformation = {},
+        onClickNextCards = {}
+    )
 }

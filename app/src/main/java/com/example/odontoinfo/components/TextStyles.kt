@@ -17,7 +17,7 @@ import com.example.odontoinfo.ui.theme.TextOverBackgroundColors
 fun Text_Title_Style(
     text_Title: String
 ){
-    Text(text = text_Title, fontStyle = FontStyle.Italic, fontSize = 25.sp, modifier = Modifier.padding(start = 15.dp, top =0.dp), color = TextOverBackgroundColors,
+    Text(text = text_Title, fontStyle = FontStyle.Italic, fontSize = 25.sp, modifier = Modifier.padding(start = 15.dp, top =0.dp), color = Color.Black,
         fontWeight = FontWeight.Bold)
 }
 
@@ -42,8 +42,8 @@ fun Text_Normal_Style(
 @Composable
 fun LettersPreview(){
     Column() {
-    Text_Title_Style("Titulosssss")
+    Text_Title_Style("Titulos")
     Text_SubTitle_Style("SubTituloo")
-    Text_Normal_Style("Texto normalll")
+    Text_Normal_Style("Texto normal")
     }
     }
